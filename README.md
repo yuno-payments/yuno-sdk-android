@@ -5,7 +5,7 @@
 | SDK line | Current version | Example app and integration guide |
 |---|---|---|
 | 2.x (Legacy) | 2.29.0 | This folder: the `app/` module and the rest of this README |
-| 3.x | 3.3.0 | [`v3/`](v3/README.md) |
+| 3.x | 3.3.1 | [`v3/`](v3/README.md) |
 
 3.x is a major release and is not API-compatible with 2.x. Each line is a standalone Gradle project: open the repository root for 2.x, or the `v3/` folder for 3.x.
 
