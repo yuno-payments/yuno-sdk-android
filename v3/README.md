@@ -4,7 +4,7 @@
 ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-1.5.4-green?logo=jetpackcompose)
 ![Min SDK](https://img.shields.io/badge/Min%20SDK-23-yellow)
 ![Target SDK](https://img.shields.io/badge/Target%20SDK-35-brightgreen)
-![Yuno SDK](https://img.shields.io/badge/Yuno%20SDK-3.3.0-purple)
+![Yuno SDK](https://img.shields.io/badge/Yuno%20SDK-3.3.1-purple)
 
 An Android example app that integrates the **Yuno Payments SDK 3.x**: checkout (Lite, Complete and Render) and enrollment (Lite and Render).
 
@@ -85,7 +85,7 @@ maven { url "https://yunopayments.jfrog.io/artifactory/snapshots-libs-release" }
 Add the dependency:
 
 ```Gradle
-implementation 'com.yuno.payments:android-sdk:3.3.0'
+implementation 'com.yuno.payments:android-sdk:3.3.1'
 ```
 
 ## How it works
@@ -169,7 +169,7 @@ Every payment and enrollment runs through a `Transaction` and reports back throu
 
 The session, the country and the controller go in a `TransactionConfig`. There is one constructor for payments (`checkoutSession`) and one for enrollments (`customerSession`). The configuration is frozen: use a new `Transaction` for a new session.
 
-In 3.3.0 the SDK invokes the controller on the main thread.
+In 3.3.1 the SDK invokes the controller on the main thread.
 
 #### Where the controller lives
 
@@ -463,7 +463,7 @@ fun String.toTransactionOutcome(): TransactionOutcome =
 
 With `showStatusScreen = true` in the `TransactionConfig`, the SDK shows its own status screen and calls `onStatus` when that screen closes. With `false` (the default) it only calls `onStatus`.
 
-In 3.3.0 these endings skip the status screen even with `showStatusScreen = true`, and only call `onStatus`:
+In 3.3.1 these endings skip the status screen even with `showStatusScreen = true`, and only call `onStatus`:
 
 - `USER_CANCEL`: the shopper left the flow, or you called `start` again while a transaction was still in progress (the one that was replaced ends this way).
 - `INTERNAL_ERROR` because your `createPayment` threw.

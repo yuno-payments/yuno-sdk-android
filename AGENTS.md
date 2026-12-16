@@ -11,14 +11,14 @@ This file is the single source of instructions for engineers and coding agents (
 - **Architecture:** MVVM (Activity + ViewModel + Compose Screen)
 - **Build System:** Gradle wrapper 8.10, Android Gradle Plugin 8.4.0 (Groovy DSL)
 - **Modules:** a single Gradle module, `:app` (see `settings.gradle`). The SDK 3.x example is a separate, standalone Gradle project in `v3/` (see "SDK 3.x example" below)
-- **SDK Version:** `com.yuno.payments:android-sdk:2.29.0` (pinned in `app/build.gradle`); the `v3/` project pins `3.3.0` in `v3/app/build.gradle`
+- **SDK Version:** `com.yuno.payments:android-sdk:2.29.0` (pinned in `app/build.gradle`); the `v3/` project pins `3.3.1` in `v3/app/build.gradle`
 - **SDK artifact repository:** `https://yunopayments.jfrog.io/artifactory/snapshots-libs-release` (declared in `settings.gradle`)
 
 Requirements to build: JDK 17 and an Android SDK with platform 35, located through `ANDROID_HOME` or `sdk.dir` in `local.properties`.
 
 ## SDK 3.x example (`v3/`)
 
-`v3/` is a standalone Gradle project with its own wrapper, `settings.gradle` and `:app` module. It integrates `com.yuno.payments:android-sdk:3.3.0` through the 3.x `Transaction` API and has its own guide, `v3/README.md`. Everything else in this file describes the 2.x app at the repository root unless it says otherwise.
+`v3/` is a standalone Gradle project with its own wrapper, `settings.gradle` and `:app` module. It integrates `com.yuno.payments:android-sdk:3.3.1` through the 3.x `Transaction` API and has its own guide, `v3/README.md`. Everything else in this file describes the 2.x app at the repository root unless it says otherwise.
 
 - **Build and test:** run the commands of "Quick Commands" from inside `v3/` (`cd v3 && ./gradlew build`). The root build does not include `v3/`.
 - **Same rules:** architecture, clean code, SDK and security, and PR rules apply to `v3/` as written.
