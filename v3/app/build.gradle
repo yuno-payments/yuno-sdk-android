@@ -88,5 +88,5 @@ dependencies {
     implementation "androidx.lifecycle:lifecycle-viewmodel-compose:2.7.0"
     implementation "androidx.lifecycle:lifecycle-runtime-ktx:2.7.0"
 
-    implementation 'com.yuno.payments:android-sdk:3.3.1'
+    implementation 'com.yuno.payments:android-sdk:3.4.0'
 }
