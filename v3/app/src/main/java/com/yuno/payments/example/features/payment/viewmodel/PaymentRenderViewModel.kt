@@ -114,7 +114,7 @@ class PaymentRenderViewModel : ViewModel() {
         paymentConfirmation.confirm()
     }
 
-    // In 3.3.1 the SDK invokes the controller on the main thread, so these transitions never race.
+    // In 3.4.0 the SDK invokes the controller on the main thread, so these transitions never race.
     private fun onLoading(isLoading: Boolean) {
         if (isLoading) showLoader() else hideLoader()
     }
